@@ -1,0 +1,36 @@
+{
+  "expo": {
+    "name": "fast_taxi_passenger",
+    "slug": "fast_taxi_passenger",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "permissions": [
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_FINE_LOCATION"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "Fast Taxi သည် သင့်တည်နေရာကို အသုံးပြုပြီး အနီးအနားရှိ ကားများကို ရှာဖွေရန် လိုအပ်ပါသည်။"
+        }
+      ]
+    ]
+  }
+}
